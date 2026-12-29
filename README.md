@@ -4,6 +4,13 @@ A collection of interactive physics simulations developed using Python and scien
 
 ## Simulations
 
+This repository currently includes four interactive simulations:
+
+1. **Simple Harmonic Motion (SHM)** – Oscillatory particle motion.
+2. **Simple Pendulum** – Multiple pendulums swinging under gravity.
+3. **General Mechanics** – Particles, applied forces, gravity and wind.
+4. **Physics Engine** – Particle dynamics and collision detection.
+
 ### Simple Harmonic Motion (SHM)
 
 An interactive 2D simulation of particles undergoing simple harmonic motion.
@@ -12,9 +19,8 @@ An interactive 2D simulation of particles undergoing simple harmonic motion.
 
 1. Run the simulation:
    ```bash
-   python shm.py
+   python SHM_simulation.py
    ```
-   Replace `shm.py` with the actual filename.
 
 2. Click anywhere on the screen to set the particle's initial position (mean position).
 
@@ -48,9 +54,8 @@ An interactive 2D pendulum simulation built using Pygame. Users can create multi
 
 1. Run the simulation:
    ```bash
-   python simple_pendulum.py
+   python SIMPLE_PENDULUM.py
    ```
-   Replace the filename with your actual Python filename.
 
 2. Click anywhere on the screen to create a pendulum bob at that position.
 
@@ -87,9 +92,8 @@ An interactive 2D physics sandbox built using Pygame. Create particles, apply ex
 
 1. Run the simulation:
    ```bash
-   python general_mechanics.py
+   python GENERAL_MECHANICS.py
    ```
-   Replace the filename with your actual Python filename.
 
 2. Press **C** to create a particle at your current mouse position.
 
@@ -131,14 +135,6 @@ An interactive 2D physics sandbox built using Pygame. Create particles, apply ex
 
 The simulation includes particle motion, external forces, gravity, wind and boundary collision behaviour.
 
-## Tech Stack
-
-- Python
-- NumPy
-- Matplotlib
-- Pygame
-- Tkinter
-
 ### Physics Engine
 
 An interactive 2D physics simulation built using Pygame, featuring randomly generated particle velocities, gravity, and collision detection with user-created line segments.
@@ -147,7 +143,7 @@ An interactive 2D physics simulation built using Pygame, featuring randomly gene
 
 1. Run the simulation:
    ```bash
-   python physics_engine.py
+   python PHYSICS_ENGINE.py
    ```
 2. Left-click to spawn a ball with random initial velocity.
 3. Right-click once to select the starting point of a line.
@@ -171,6 +167,14 @@ An interactive 2D physics simulation built using Pygame, featuring randomly gene
 - Line-segment collision detection
 - Velocity reflection during collisions
 - Boundary collision handling
+
+## Tech Stack
+
+- Python
+- NumPy
+- Matplotlib
+- Pygame
+- Tkinter
 
 ## Getting Started
 
